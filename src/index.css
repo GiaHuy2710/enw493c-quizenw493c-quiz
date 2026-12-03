@@ -490,3 +490,89 @@ textarea {
     display: none !important;
   }
 }
+
+@media (max-width: 640px) {
+  html,
+  body {
+    overflow-x: hidden;
+  }
+
+  .topbar {
+    padding: 8px 10px;
+    gap: 8px;
+  }
+
+  .topbar-left {
+    gap: 8px;
+  }
+
+  .topbar-right {
+    gap: 6px;
+  }
+
+  .topbar-deck-title {
+    display: none;
+  }
+
+  .pill-btn {
+    padding: 6px 10px;
+    font-size: 12px;
+    border-radius: 9px;
+  }
+
+  .icon-btn {
+    width: 32px;
+    height: 32px;
+    border-radius: 9px;
+  }
+
+  .mobile-only-tabs {
+    padding: 10px 10px 0;
+    gap: 8px;
+  }
+
+  .mobile-only-tabs .pill-btn {
+    flex: 1;
+    justify-content: center;
+    padding: 9px 10px;
+    font-size: 13px;
+  }
+
+  .quiz-workspace {
+    padding: 10px;
+    gap: 12px;
+  }
+
+  .question-card {
+    padding: 16px 14px;
+    border-radius: 16px;
+  }
+
+  .question-header {
+    padding-bottom: 12px;
+    margin-bottom: 14px;
+    gap: 8px;
+  }
+
+  .option-card {
+    padding: 12px;
+    gap: 10px;
+    border-radius: 12px;
+  }
+
+  .option-letter {
+    width: 30px;
+    height: 30px;
+    font-size: 13px;
+    border-radius: 8px;
+  }
+
+  .side-card {
+    padding: 14px;
+    border-radius: 14px;
+  }
+
+  .shortcut-bar {
+    display: none;
+  }
+}
