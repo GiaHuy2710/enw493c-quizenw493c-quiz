@@ -108,10 +108,13 @@ export const ModeSelectorModal: React.FC<ModeSelectorModalProps> = ({
         style={{
           width: '100%',
           maxWidth: 620,
+          maxHeight: 'calc(100dvh - 24px)',
+          display: 'flex',
+          flexDirection: 'column',
           background: 'var(--bg-surface)',
           border: '1px solid var(--border-strong)',
-          borderRadius: 22,
-          padding: 24,
+          borderRadius: 20,
+          padding: '18px 18px 16px',
           boxShadow: '0 24px 64px rgba(0,0,0,0.6)',
         }}
       >
@@ -121,7 +124,8 @@ export const ModeSelectorModal: React.FC<ModeSelectorModalProps> = ({
             alignItems: 'flex-start',
             justifyContent: 'space-between',
             gap: 12,
-            marginBottom: 18,
+            marginBottom: 14,
+            flexShrink: 0,
           }}
         >
           <div>
@@ -140,6 +144,15 @@ export const ModeSelectorModal: React.FC<ModeSelectorModalProps> = ({
           </button>
         </div>
 
+        <div
+          style={{
+            flex: 1,
+            minHeight: 0,
+            overflowY: 'auto',
+            WebkitOverflowScrolling: 'touch',
+            paddingRight: 2,
+          }}
+        >
         {/* 4 Modes Grid */}
         <div
           style={{
@@ -234,8 +247,19 @@ export const ModeSelectorModal: React.FC<ModeSelectorModalProps> = ({
             onChange={() => setShuffleOptions((v) => !v)}
           />
         </div>
+        </div>
 
-        <div style={{ display: 'flex', justifyContent: 'flex-end', gap: 10 }}>
+        <div
+          style={{
+            display: 'flex',
+            justifyContent: 'flex-end',
+            gap: 10,
+            flexShrink: 0,
+            paddingTop: 14,
+            marginTop: 12,
+            borderTop: '1px solid var(--border-subtle)',
+          }}
+        >
           <button type="button" onClick={onClose} className="pill-btn" style={{ padding: '10px 16px' }}>
             Hủy
           </button>
